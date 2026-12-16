@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>คิดต้นทุนและราคาขาย</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>คิดต้นทุนและราคาขาย</h1>
+  <p class="notice"><strong>ราคาของและสูตรที่ใส่ไว้ตอนแรกเป็นค่าสมมติ</strong> แก้เป็นราคาที่ซื้อจริงและปริมาณที่ชั่งจริงก่อนใช้ตัดสินใจ
+    ผลลัพธ์ยัง<strong>ไม่รวมค่าไฟ ค่าน้ำ และค่าแรงของเจ้าของร้าน</strong></p>
+  <noscript><p class="notice">ต้องเปิดใช้ JavaScript จึงจะคำนวณได้</p></noscript>
+</header>
+<nav aria-label="ไปยังส่วนต่าง ๆ">
+  <a href="#prices">ราคาของ</a> <a href="#settings">ตั้งค่า</a> <a href="#results">ผลแต่ละเมนู</a>
+  <p id="overview" role="status"></p>
+  <p id="storage-message" class="error" role="alert"></p>
+</nav>
+<main>
+  <div class="inputs">
+    <section id="prices">
+      <h2>ราคาของที่ซื้อ</h2>
+      <p class="help">ใส่ตามที่ซื้อจริง: จ่ายไปกี่บาท ได้ของเท่าไร (1 กก. = 1,000 กรัม, 1 ลิตร = 1,000 มล.)</p>
+      <div id="ingredients"></div>
+    </section>
+    <section id="settings">
+      <h2>บรรจุภัณฑ์และตั้งค่า</h2>
+      <div id="general"></div>
+      <button type="button" id="reset">ล้างที่แก้ กลับเป็นค่าเริ่มต้น</button>
+      <p class="help">ที่แก้ไว้จะบันทึกในเบราว์เซอร์ของเครื่องนี้เท่านั้น</p>
+    </section>
+  </div>
+  <section id="results">
+    <h2>ผลแต่ละเมนู</h2>
+    <p class="help"><strong>เหลือ</strong> คือเงินหลังหักวัตถุดิบและบรรจุภัณฑ์แล้ว ในแอปหักค่า GP และ VAT ของค่า GP ด้วย ·
+      <strong>ควรตั้ง</strong> คือราคาที่ทำให้เหลือตามเป้าพอดี ปัดขึ้นได้ตามสะดวก ·
+      <strong>เงินรับสุทธิจากแอป</strong> ยังไม่หักต้นทุน จึงไม่ใช่กำไร · หน่วยเป็นบาท</p>
+    <div id="menu"></div>
+  </section>
+</main>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
