@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>แผนเปิดร้าน</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>แผนเปิดร้าน</h1>
+  <p class="notice"><strong>เป้าวันเปิดร้าน อังคาร 19 ม.ค. 2570</strong> ถ้ายังไม่พร้อมให้เลื่อนเป็น 2 ก.พ. ·
+    งบทุกหมวดเป็นตัวเลขประมาณ เช็กราคาจริงก่อนซื้อ</p>
+  <noscript><p class="notice">ต้องเปิดใช้ JavaScript จึงจะเห็นเช็กลิสต์</p></noscript>
+</header>
+<nav aria-label="ไปยังส่วนต่าง ๆ">
+  <a href="index.html">คิดต้นทุน</a> <a href="#shopping">ของที่ต้องซื้อ</a> <a href="#roadmap">งานตามแผน</a>
+  <p id="storage-message" class="error" role="alert"></p>
+</nav>
+<main class="plan">
+  <section id="shopping">
+    <h2>ของที่ต้องซื้อ <span class="count" id="shopping-count"></span></h2>
+    <p class="help">มีแล้ว ไม่ต้องซื้อ: อุปกรณ์ทำน้ำเงี้ยว ตู้เย็น โต๊ะ ตาชั่ง 0.1 กรัม น้ำสำหรับชง ถังน้ำแข็ง 10 ลิตร</p>
+    <div id="shopping-list"></div>
+    <p class="help">ยังไม่ต้องซื้อจนกว่าจะมีกำไร: ถังน้ำแข็งใบใหญ่ สีทาผนัง เคาน์เตอร์ โคมไฟ ต้นไม้</p>
+  </section>
+  <section id="roadmap">
+    <h2>งานตามแผน <span class="count" id="roadmap-count"></span></h2>
+    <p class="help">ทำทีละเฟสจากบนลงล่าง</p>
+    <div id="roadmap-list"></div>
+    <button type="button" id="reset">ล้างที่ติ๊กไว้ทั้งหมด</button>
+    <p class="help">ที่ติ๊กไว้จะบันทึกในเบราว์เซอร์ของเครื่องนี้เท่านั้น</p>
+  </section>
+</main>
+<script src="plan.js"></script>
+</body>
+</html>
